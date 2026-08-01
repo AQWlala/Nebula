@@ -183,7 +183,7 @@ jobs:
         # suite for 60 minutes.  Without this, one hanging integration
         # test (e.g. a gRPC server waiting for a connection) blocks all
         # subsequent tests when running with --test-threads=1.
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.4
         with:
           tool: cargo-nextest
       - name: Verify cargo-nextest
@@ -506,7 +506,7 @@ jobs:
       - name: Install protoc
         run: sudo apt-get install -y protobuf-compiler
       - name: Install cargo-nextest
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.4
         with:
           tool: cargo-nextest
       - name: Build integration tests
