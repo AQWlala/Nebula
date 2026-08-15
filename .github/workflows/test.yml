@@ -23,7 +23,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache cargo
-        uses: Swatinem/rust-cache@v2.9.1
+        uses: Swatinem/rust-cache@v2.9.2
         with:
           workspaces: src-tauri -> target
           cache-on-failure: true
@@ -113,7 +113,7 @@ jobs:
         # (run #82),v2.9.1 是固定 tag 不受此影响。
         # `cache-on-failure` 让编译失败时也保存缓存(部分依赖已编译)。
         # `prefix-key: v2-` 沿用旧前缀,复用 v2.7.7 时代的缓存。
-        uses: Swatinem/rust-cache@v2.9.1
+        uses: Swatinem/rust-cache@v2.9.2
         with:
           workspaces: src-tauri -> target
           cache-on-failure: true
@@ -494,7 +494,7 @@ jobs:
           toolchain: stable
           components: clippy,rustfmt
       - name: Cache cargo
-        uses: Swatinem/rust-cache@v2.9.1
+        uses: Swatinem/rust-cache@v2.9.2
         with:
           workspaces: src-tauri -> target
           cache-on-failure: true
